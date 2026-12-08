@@ -17,7 +17,8 @@ the model and the view together.
 - [SceneBuilder Installation Link](https://gluonhq.com/products/scene-builder/)
 
 ### Technology Requirements
-- JDK 17+ and JavaFX 17+
+- JDK 17+
+- JavaFX 17+
 - VSCode or IDE of choice (VSCode recommended)
 - Extension Pack for Java (VSCode extension) from Microsoft
 

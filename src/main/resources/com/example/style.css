@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Silkscreen:wght@400;700&display=swap');
+                
+
+.body-main{
+    -fx-background-color: rgb(255, 251, 254);
+    -max_height: 1000em;
+}
+
+.button-main{
+    -fx-min-width: 5em;
+    -fx-background-color: rgb(46, 196, 182);
+    -fx-text-fill: rgb(40, 108, 100);
+    -fx-font-size: 18;
+    -fx-font-family: 'Fugaz One';
+    -fx-background-radius: 15;  
+}
+
+.button-main:hover{
+    -fx-background-color: rgb(40, 108, 100);
+    -fx-text-fill: rgb(46, 196, 182);
+}
+
+.text-buttons{
+    -fx-min-width: 6em;
+    -fx-background-color: rgb(46, 196, 182);
+    -fx-text-fill: rgb(40, 108, 100);
+    -fx-font-size: 12;
+    -fx-font-family: 'Fugaz One';
+    -fx-background-radius: 15;
+    
+}
+
+.text-buttons:hover{
+    -fx-background-color: rgb(40, 108, 100);
+    -fx-text-fill: rgb(46, 196, 182);
+}
+
+.label-text{
+    -fx-text-fill: rgb(40, 108, 100);
+    -fx-font-size: 16;
+    -fx-font-family: 'Fugaz One';
+}
+
+.scoreboard{
+    -fx-control-inner-background: rgb(43, 6, 30);
+    -fx-border-color: rgb(255, 251, 254);
+    -fx-text-fill: rgb(255, 251, 254);
+    -fx-alignment: center;
+    -fx-background-radius: 10;
+    -fx-max-width: 20em;
+    -fx-max-height: 1em;
+    -fx-font-family: 'Silkscreen', sans-serif;
+    -fx-font-size: 40;                               
+}
+
+.scoreboard .scroll-pane .content .text{
+    -fx-text-alignment: center;
+}
+
+.fillin{
+    -fx-control-inner-background: rgb(43, 6, 30);
+    -fx-border-color: rgb(255, 251, 254);
+    -fx-text-fill: rgb(255, 251, 254);
+    -fx-background-radius: 10;
+    -fx-font-family: 'Fugaz One';
+    -fx-font-size: 13;
+    -fx-max-width: 12em;
+    -fx-max-height: 12em;
+    /* -fx-border-radius: 10; */
+}
+
+.last-move{
+    -fx-control-inner-background: rgb(43, 6, 30);
+    -fx-border-color: rgb(255, 251, 254);
+    -fx-text-fill: rgb(255, 251, 254);
+    -fx-alignment: center;
+    -fx-background-radius: 10;
+    -fx-font-family: 'Fugaz One';
+    -fx-font-size: 15;
+    -fx-max-width: 100em;
+}
+
+.last-move .scroll-pane .content .text{
+    -fx-text-alignment: center;
+}
+
+.team-pic {
+    -fx-image: url("file:/C:/Users/natal/OneDrive/Documents/csce314_java/final_project/src/iconDefault.png");
+    -fx-background-radius: 20;
+}
+
+.divider {
+    -fx-color: rgb(40, 108, 100);
+}
+
+.team-select{
+    -fx-color: rgb(189, 239, 234);
+    -fx-font-family: 'Fugaz One';
+    -fx-font-size: 14;
+}
+
+.alert.dialog-pane{
+    -fx-background-color: rgb(255, 251, 254);
+    -fx-padding: 10px;
+}
+.alert.dialog-pane .header-panel {
+    -fx-background-color: rgb(46, 196, 182);
+    -fx-padding: 5px;
+    -fx-font-family: 'Fugaz One';
+    -fx-font-size: 18px;
+    -fx-text-fill:rgb(40, 108, 100);
+}
+
+.alert.dialog-pane .content {
+    -fx-font-size: 14px;
+    -fx-font-family: 'Fugaz One';
+    -fx-text-fill:rgb(40, 108, 100);
+}
+
+.alert.dialog-pane .button-bar {
+        -fx-background-color:rgb(255, 251, 254);
+    }
+
+    .alert.dialog-pane .button {
+        -fx-background-color: rgb(46, 196, 182);
+        -fx-text-fill: rgb(40, 108, 100);
+        -fx-font-weight: bold;
+        -fx-font-family: 'Fugaz One';
+        -fx-background-radius: 20;
+    }
+
+    .alert.dialog-pane .button:hover {
+        -fx-background-color: rgb(40, 108, 100);
+        -fx-text-fill: rgb(46, 196, 182);
+    }
+    
